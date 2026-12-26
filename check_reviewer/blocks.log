@@ -1,0 +1,8 @@
+block P=1 N=[541,605] P=1 T=541 H=302 k=6 UNSAT nodes=17052793 sec=60
+block P=0 N=[541,605] P=0 T=541 H=302 k=6 UNSAT nodes=17429742 sec=64
+block P=1 N=[606,670] P=1 T=606 H=334 k=6 UNSAT nodes=25817482 sec=107
+block P=0 N=[606,670] P=0 T=606 H=334 k=6 UNSAT nodes=27083643 sec=113
+block P=0 N=[671,735] P=0 T=671 H=367 k=6 UNSAT nodes=38169668 sec=190
+block P=1 N=[671,735] P=1 T=671 H=367 k=6 UNSAT nodes=38189596 sec=195
+block P=0 N=[736,800] P=0 T=736 H=399 k=6 UNSAT nodes=54402900 sec=319
+block P=1 N=[736,800] P=1 T=736 H=399 k=6 UNSAT nodes=53772651 sec=331
